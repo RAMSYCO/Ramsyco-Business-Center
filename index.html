@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAMSYCO BUSINESS CENTER - Infographie & Sérigraphie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        .floating-delay-1 {
+            animation-delay: 0.5s;
+        }
+        .floating-delay-2 {
+            animation-delay: 1s;
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        .bg-gradient-primary {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .floating-btn {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        .floating-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/22893769417" class="fixed bottom-8 right-8 bg-green-500 text-white p-4 rounded-full z-50 floating-btn">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Floating Call Button -->
+    <a href="tel:+22893769417" class="fixed bottom-8 right-28 bg-blue-500 text-white p-4 rounded-full z-50 floating-btn">
+        <i class="fas fa-phone text-2xl"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-gradient">RAMSYCO</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#accueil" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2">Accueil</a>
+                    <a href="#apropos" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2">À propos</a>
+                    <a href="#services" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2">Services</a>
+                    <a href="#produits" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2">Produits</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2">Contact</a>
+                    <a href="#devis" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition">Demander un devis</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="mobile-menu-button p-2 focus:outline-none">
+                        <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="mobile-menu hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#accueil" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Accueil</a>
+                <a href="#apropos" class="block px-3 py-2 text-gray-700 hover:text-blue-600">À propos</a>
+                <a href="#services" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Services</a>
+                <a href="#produits" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Produits</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Contact</a>
+                <a href="#devis" class="block bg-blue-600 text-white px-3 py-2 rounded-md text-center">Demander un devis</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="bg-gradient-primary text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Solutions Professionnelles en Infographie & Sérigraphie</h1>
+                    <p class="text-xl mb-8">Expert avec 5 ans d'expérience à Lomé. Nous avons formé 11 apprentis et réalisé des centaines de projets.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#services" class="bg-white text-blue-600 px-6 py-3 rounded-md font-medium hover:bg-gray-100 transition">Nos Services</a>
+                        <a href="#contact" class="border-2 border-white text-white px-6 py-3 rounded-md font-medium hover:bg-white hover:text-blue-600 transition">Nous Contacter</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="https://images.unsplash.com/photo-1560419015-7c427e8ae5ba?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Services d'impression" class="rounded-lg shadow-xl w-full max-w-md floating">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">À propos de Ramsyco</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="À propos" class="rounded-lg shadow-xl w-full floating-delay-1">
+                </div>
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Notre expertise à votre service</h3>
+                    <p class="text-gray-600 mb-6">Fondé en 2018, Ramsyco Business Center s'est rapidement imposé comme un leader dans les domaines de l'infographie et de la sérigraphie à Lomé. Notre engagement envers l'excellence et la satisfaction client nous a permis de bâtir une solide réputation.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-2">
+                                <i class="fas fa-check text-blue-600"></i>
+                            </div>
+                            <p class="ml-3 text-gray-600">Plus de 5 ans d'expérience dans le secteur</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-2">
+                                <i class="fas fa-check text-blue-600"></i>
+                            </div>
+                            <p class="ml-3 text-gray-600">11 apprentis formés avec succès</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-2">
+                                <i class="fas fa-check text-blue-600"></i>
+                            </div>
+                            <p class="ml-3 text-gray-600">Des centaines de projets réalisés pour des clients satisfaits</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-2">
+                                <i class="fas fa-check text-blue-600"></i>
+                            </div>
+                            <p class="ml-3 text-gray-600">Technologies modernes et approche innovante</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Nos Services</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <!-- Formations -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-8 text-center">🔧 Nos Formations Techniques</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-print text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Impression sur tous supports</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Préparation d'écran d'impression</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Utilisation des peintures</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Différents types d'impression</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-wifi text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Installation WiFi & Réseaux</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Création de zones connectées</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Formation sur routeurs et câblages</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Antennes PTP</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-lock text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Configuration VPN & Sécurité</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Navigation protégée</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Accès sécurisé aux données</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Solutions de sécurité numérique</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-palette text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Design Visuel & Branding</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Création de visuels WhatsApp/TikTok</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Cartes de visite et d'invitation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Slogans animés et logos</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-laptop-code text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Systèmes d'exploitation</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Installation et mise à jour</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Optimisation de votre ordinateur</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Logiciels professionnels</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-graduation-cap text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Formation personnalisée</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Adaptée à tous les niveaux</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Approche pratique</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Support continu</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Services de Création & Impression -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-8 text-center">🎨 Services de Création & Impression</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-key text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Portes-clés personnalisés</h4>
+                        <p class="text-gray-600">Créez des portes-clés uniques avec vos logos, photos ou messages.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-stamp text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Tampons express</h4>
+                        <p class="text-gray-600">Tampons manuels et automatiques pour tous vos besoins professionnels.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-id-card text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Photos passeport et identité</h4>
+                        <p class="text-gray-600">Photos conformes aux normes pour passeport, carte d'identité et visa.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-tshirt text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Flocage sur textiles</h4>
+                        <p class="text-gray-600">Personnalisation de t-shirts, casquettes, pagnes et maillots.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-ad text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Autocollants et kakémonos</h4>
+                        <p class="text-gray-600">Support publicitaires de qualité pour votre entreprise.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-print text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Impression sur tout support</h4>
+                        <p class="text-gray-600">Photocopie couleur et N/B, impression numérique de haute qualité.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Autres prestations -->
+            <div>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-8 text-center">🛍 Autres prestations</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-shopping-cart text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Achat en ligne assisté</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Commandes internationales</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Suivi et livraison</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Paiement sécurisé</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md hover-scale">
+                        <div class="text-blue-600 mb-4">
+                            <i class="fas fa-bullhorn text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3">Annonces professionnelles</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Bannières WhatsApp & TikTok</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Vidéos 3D cartoon</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-blue-500 mt-1 mr-2"></i>
+                                <span>Montages dynamiques et impactants</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 bg-blue-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">🌟 Pourquoi choisir Ramsyco ?</h2>
+                <div class="w-20 h-1 bg-white mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center p-6 rounded-lg bg-blue-700 hover-scale">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Service rapide et précis</h3>
+                    <p class="text-blue-100">Livraison dans les délais avec une qualité irréprochable.</p>
+                </div>
+                <div class="text-center p-6 rounded-lg bg-blue-700 hover-scale">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Expertise reconnue</h3>
+                    <p class="text-blue-100">5 ans d'expérience au service de votre satisfaction.</p>
+                </div>
+                <div class="text-center p-6 rounded-lg bg-blue-700 hover-scale">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Flexibilité</h3>
+                    <p class="text-blue-100">Adaptation à tous vos besoins spécifiques.</p>
+                </div>
+                <div class="text-center p-6 rounded-lg bg-blue-700 hover-scale">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Accompagnement</h3>
+                    <p class="text-blue-100">Support personnalisé et formation pratique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produits" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Nos Produits</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <!-- Nos réalisations -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-8 text-center">Nos Réalisations</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="rounded-lg overflow-hidden shadow-lg hover-scale">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Cartes de visite" class="w-full h-64 object-cover">
+                        <div class="p-6 bg-white">
+                            <h4 class="text-xl font-semibold mb-2">Cartes de visite</h4>
+                            <p class="text-gray-600">Design élégant et professionnel pour votre entreprise.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="rounded-lg overflow-hidden shadow-lg hover-scale">
+                        <img src="https://images.unsplash.com/photo-1579273166542-2f7f098ecd44?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Enseignes lumineuses" class="w-full h-64 object-cover">
+                        <div class="p-6 bg-white">
+                            <h4 class="text-xl font-semibold mb-2">Enseignes lumineuses</h4>
+                            <p class="text-gray-600">Visibilité maximale pour votre commerce.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="rounded-lg overflow-hidden shadow-lg hover-scale">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1528&q=80" alt="Kakémonos" class="w-full h-64 object-cover">
+                        <div class="p-6 bg-white">
+                            <h4 class="text-xl font-semibold mb-2">Kakémonos</h4>
+                            <p class="text-gray-600">Support publicitaire mobile et efficace.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="rounded-lg overflow-hidden shadow-lg hover-scale">
+                        <img src="https://images.unsplash.com/photo-1560869713-8174bfc1a388?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Bâches numériques" class="w-full h-64 object-cover">
+                        <div class="p-6 bg-white">
+                            <h4 class="text-xl font-semibold mb-2">Bâches numériques</h4>
+                            <p class="text-gray-600">Impression grand format de haute qualité.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="rounded-lg overflow-hidden shadow-lg hover-scale">
+                        <img src="https://images.unsplash.com/photo-1527719327859-c6ce80353573?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1474&q=80" alt="T-shirts personnalisés" class="w-full h-64 object-cover">
+                        <div class="p-6 bg-white">
+                            <h4 class="text-xl font-semibold mb-2">T-shirts personnalisés</h4>
+                            <p class="text-gray-600">Flocage et impression sur textiles.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="rounded-lg overflow-hidden shadow-lg hover-scale">
+                        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1525&q=80" alt="Autocollants" class="w-full h-64 object-cover">
+                        <div class="p-6 bg-white">
+                            <h4 class="text-xl font-semibold mb-2">Autocollants</h4>
+                            <p class="text-gray-600">Personnalisation pour tous vos besoins.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Promotions -->
+            <div>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-8 text-center">Promotions</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-gradient-primary rounded-lg p-8 text-white hover-scale">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-yellow-400 text-blue-800 font-bold px-3 py-1 rounded-full mr-4">-20%</span>
+                            <h4 class="text-xl font-semibold">Pack Starter Business</h4>
+                        </div>
+                        <p class="mb-6">Le pack idéal pour démarrer votre activité avec des outils professionnels.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start">
+                                <i class="fas fa-check mt-1 mr-2"></i>
+                                <span>100 cartes de visite</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check mt-1 mr-2"></i>
+                                <span>50 autocollants personnalisés</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check mt-1 mr-2"></i>
+                                <span>1 bannière WhatsApp</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check mt-1 mr-2"></i>
+                                <span>1 tampon professionnel</span>
+                            </li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold">75.000 FCFA</span>
+                            <span class="line-through text-blue-200">90.000 FCFA</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-primary rounded-lg p-8 text-white hover-scale">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-yellow-400 text-blue-800 font-bold px-3 py-1 rounded-full mr-4">-30%</span>
+                            <h4 class="text-xl font-semibold">Formation Complète</h4>
+                        </div>
+                        <p class="mb-6">Formation intensive en infographie et sérigraphie avec certification.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start">
+                                <i class="fas fa-check mt-1 mr-2"></i>
+                                <span>30 heures de formation pratique</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check mt-1 mr-2"></i>
+                                <span>Support de cours complet</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check mt-1 mr-2"></i>
+                                <span>Accès aux logiciels professionnels</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check mt-1 mr-2"></i>
+                                <span>Certification Ramsyco</span>
+                            </li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold">150.000 FCFA</span>
+                            <span class="line-through text-blue-200">200.000 FCFA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Témoignages de nos clients</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md hover-scale">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Le service de Ramsyco est exceptionnel. Mes cartes de visite ont été livrées avant la date promise et la qualité est impeccable. Je recommande vivement!"</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Afi Johnson</h4>
+                            <p class="text-gray-500 text-sm">Entrepreneure</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover-scale">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"La formation en infographie que j'ai suivie chez Ramsyco a transformé ma carrière. L'approche pratique et le suivi personnalisé font toute la différence."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Koffi Mensah</h4>
+                            <p class="text-gray-500 text-sm">Designer Graphique</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover-scale">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Nous travaillons avec Ramsyco depuis 2 ans pour toutes nos impressions. Leur réactivité et leur professionnalisme nous ont convaincus de rester fidèles."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Aya Touré</h4>
+                            <p class="text-gray-500 text-sm">Directrice Marketing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Contactez-nous</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="md:flex">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">📌 Nos coordonnées</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-3">
+                                <i class="fas fa-map-marker-alt text-blue-600"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-900">Adresse</h4>
+                                <p class="text-gray-600">Agoè Nyivé Catholique – 50m avant Mutuelle AKWABA, près de l'Église Marie Théotokos, Lomé</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-3">
+                                <i class="fas fa-phone-alt text-blue-600"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-900">Téléphone / WhatsApp</h4>
+                                <p class="text-gray-600">+228 93 76 94 17</p>
+                                <p class="text-gray-600">+228 92 42 05 16</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-3">
+                                <i class="fas fa-envelope text-blue-600"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-900">Email</h4>
+                                <p class="text-gray-600">contact@ramsyco.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-3">
+                                <i class="fas fa-clock text-blue-600"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-900">Horaires d'ouverture</h4>
+                                <p class="text-gray-600">Lundi à Vendredi : 7h – 18h</p>
+                                <p class="text-gray-600">Samedi : 7h – 15h</p>
+                                <p class="text-gray-600">Dimanche : Fermé</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-6">📍 Nous trouver</h3>
+                        <div class="rounded-lg overflow-hidden">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d1.2415008152947576!3d6.2016312954932375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1021584d4a3f9c9f%3A0x1a3b1d1d1d1d1d1d!2sAgo%C3%A8%20Nyiv%C3%A9%20Catholique!5e0!3m2!1sfr!2stg!4v1620000000000!5m2!1sfr!2stg" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">📝 Envoyez-nous un message</h3>
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nom complet</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:ring-blue-500 focus:border-blue-500">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:ring-blue-500 focus:border-blue-500">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Téléphone</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Sujet</label>
+                            <select id="subject" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:ring-blue-500 focus:border-blue-500">
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="infographie">Infographie</option>
+                                <option value="serigraphie">Sérigraphie</option>
+                                <option value="formation">Formation</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:ring-blue-500 focus:border-blue-500"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full bg-blue-600 text-white px-6 py-3 rounded-md font-medium hover:bg-blue-700 transition">Envoyer le message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Devis Section -->
+    <section id="devis" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white p-8 md:p-12 rounded-lg shadow-xl">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4">Demander un devis</h2>
+                    <p class="text-gray-600">Remplissez ce formulaire pour recevoir un devis personnalisé dans les plus brefs délais.</p>
+                </div>
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="devis-name" class="block text-sm font-medium text-gray-700 mb-1">Nom complet</label>
+                            <input type="text" id="devis-name" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="devis-email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email" id="devis-email" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="devis-phone" class="block text-sm font-medium text-gray-700 mb-1">Téléphone</label>
+                        <input type="tel" id="devis-phone" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="devis-service" class="block text-sm font-medium text-gray-700 mb-1">Service demandé</label>
+                        <select id="devis-service" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:ring-blue-500 focus:border-blue-500">
+                            <option value="">Sélectionnez un service</option>
+                            <option value="infographie">Infographie</option>
+                            <option value="serigraphie">Sérigraphie</option>
+                            <option value="formation">Formation</option>
+                            <option value="impression">Impression</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="devis-details" class="block text-sm font-medium text-gray-700 mb-1">Détails de votre demande</label>
+                        <textarea id="devis-details" rows="5" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:ring-blue-500 focus:border-blue-500" placeholder="Décrivez en détail ce dont vous avez besoin (quantité, dimensions, couleurs, délais, etc.)"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-3">Pièces jointes (facultatif)</label>
+                        <div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-gray-300 border-dashed rounded-md">
+                            <div class="space-y-1 text-center">
+                                <svg class="mx-auto h-12 w-12 text-gray-400" stroke="currentColor" fill="none" viewBox="0 0 48 48" aria-hidden="true">
+                                    <path d="M28 8H12a4 4 0 00-4 4v20m32-12v8m0 0v8a4 4 0 01-4 4H12a4 4 0 01-4-4v-4m32-4l-3.172-3.172a4 4 0 00-5.656 0L28 28M8 32l9.172-9.172a4 4 0 015.656 0L28 28m0 0l4 4m4-24h8m-4-4v8m-12 4h.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                                <div class="flex text-sm text-gray-600">
+                                    <label for="file-upload" class="relative cursor-pointer bg-white rounded-md font-medium text-blue-600 hover:text-blue-500 focus-within:outline-none">
+                                        <span>Uploader un fichier</span>
+                                        <input id="file-upload" name="file-upload" type="file" class="sr-only">
+                                    </label>
+                                    <p class="pl-1">ou glisser-déposer</p>
+                                </div>
+                                <p class="text-xs text-gray-500">PNG, JPG, PDF jusqu'à 10MB</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full bg-blue-600 text-white px-6 py-3 rounded-md font-medium hover:bg-blue-700 transition">Demander un devis</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-6">RAMSYCO</h3>
+                    <p class="text-gray-400 mb-6">Solutions Professionnelles en Infographie & Sérigraphie à Lomé depuis 2018.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Liens rapides</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#accueil" class="text-gray-400 hover:text-white transition">Accueil</a></li>
+                        <li><a href="#apropos" class="text-gray-400 hover:text-white transition">À propos</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Services</a></li>
+                        <li><a href="#produits" class="text-gray-400 hover:text-white transition">Produits</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Infographie</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Sérigraphie</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Formations</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Impression</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Achat en ligne</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Contact</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3"></i>
+                            <span>Agoè Nyivé Catholique, Lomé</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt mt-1 mr-3"></i>
+                            <span>+228 93 76 94 17</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope mt-1 mr-3"></i>
+                            <span>contact@ramsyco.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2023 Ramsyco Business Center. Tous droits réservés.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition">Politique de confidentialité</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">Conditions d'utilisation</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Add shadow to navbar on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 10) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
